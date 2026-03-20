@@ -1,0 +1,13 @@
+.container {
+  text-align: center;
+  padding: 40px;
+}
+
+.button {
+  padding: 10px 20px;
+  background-color: orange;
+  border: none;
+  cursor: pointer;
+  color: white;
+  border-radius: 5px;
+}
