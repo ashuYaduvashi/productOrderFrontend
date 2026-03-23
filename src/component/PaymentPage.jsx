@@ -16,12 +16,12 @@ const PaymentPage = () => {
 
     try {
      
-      await API.post("/api/payment/create-order", {
-        orderId: order.id,
-        amount: order.totalPrice,
-        customerName: order.customerName,
-        email: order.email,
-      });
+      // await API.post("/api/payment/create-order", {
+      //   orderId: order.id,
+      //   amount: order.totalPrice,
+      //   customerName: order.customerName,
+      //   email: order.email,
+      // });
 
       
       await API.post("/api/payment/update-order", null, {

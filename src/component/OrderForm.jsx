@@ -24,7 +24,8 @@ const OrderForm = () => {
       customerName: form.customerName,
       email: form.email,
     };
-
+  console.log(order);
+  
     API.post("/orders", order)
       .then(res => {
         navigate("/payment", { state: res.data });
